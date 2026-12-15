@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Narrail for macOS
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Narrail Version & Channel
+      description: e.g. v1.0.0 (Direct DMG) or Mac App Store
+      placeholder: "v1.0.0 (Direct DMG)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Hardware
+      placeholder: "macOS 15.x, MacBook Pro M3"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Clear steps to trigger the issue. Please omit confidential client audio or transcripts.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
