@@ -14,7 +14,7 @@
   <strong>什么时间、什么地点、谁说了什么——全部留在本机。</strong><br />
   <a href="https://narrail.ai/zh">简体中文官网</a> ·
   <a href="https://narrail.ai/zh-hant">繁體中文官網</a> ·
-  <a href="https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.0.0.dmg">下载 macOS 安装包 (.dmg)</a> ·
+  <a href="https://narrail.ai/zh/download">下载 macOS 安装包 (.dmg)</a> ·
   <a href="https://narrail.ai/zh/compare/narrail-vs-macwhisper">Narrail 对比 MacWhisper</a> ·
   <a href="./README.md">English</a>
 </p>

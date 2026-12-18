@@ -13,7 +13,7 @@
 <p align="center">
   <strong>Who said what, when, and where—100% on your Mac.</strong><br />
   <a href="https://narrail.ai">Website</a> ·
-  <a href="https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.0.0.dmg">Download macOS (.dmg)</a> ·
+  <a href="https://narrail.ai/download">Download macOS (.dmg)</a> ·
   <a href="https://narrail.ai/compare/narrail-vs-macwhisper">Narrail vs. MacWhisper</a> ·
   <a href="https://narrail.ai/solutions">Solutions</a> ·
   <a href="https://narrail.ai/blog">Guides</a> ·
