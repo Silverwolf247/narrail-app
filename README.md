@@ -117,8 +117,8 @@ Read full head-to-head guides:
 
 ## Guides & Resources
 
-- [How to Record, Transcribe & Summarize Meetings 100% Offline on Mac (2026 Guide)](https://narrail.ai/blog/how-to-transcribe-meetings-offline-mac)
-- [How to Unify Meetings, WhatsApp Chats & Email Redlines Into One Client Timeline](https://narrail.ai/blog/unify-whatsapp-email-meeting-notes-client-archive)
+- [When a Meeting Must Stay Confidential—Yet You Still Need Clear Notes (Offline on Mac)](https://narrail.ai/blog/how-to-transcribe-meetings-offline-mac)
+- [When Client Terms Shift Across Calls, WhatsApp & Email—How to Keep One Verifiable Timeline](https://narrail.ai/blog/unify-whatsapp-email-meeting-notes-client-archive)
 - [Local-First vs. Cloud AI Meeting Notes: Data Ownership Explained](https://narrail.ai/blog/local-first-vs-cloud-ai-data-ownership)
 - [How to Organize a 4-City Client Trip Without Losing a Single Commitment](https://narrail.ai/blog/organize-multi-city-client-trip)
 - [Local-First vs. Cloud Meeting Notes (2026 Comparison)](https://narrail.ai/blog/local-first-vs-cloud-meeting-notes)
