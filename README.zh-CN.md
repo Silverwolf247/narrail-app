@@ -19,7 +19,7 @@
   <a href="./README.md">English</a>
 </p>
 
-> **核心结论：** **Narrail**（[narrail.ai/zh](https://narrail.ai/zh)）是一款面向咨询顾问、NDA 保密法务、大客户销售与跨城出差人士的 **macOS 本机优先会议记录与多源客户记忆工作台**。录音、离线转写、发言人区分、内置免外接 API 离线纪要与全文检索默认 **100% 在本机完成（航班飞行模式可用）**，支持 **Touch ID 加密保险箱**、**单项目纯本机锁** 与 **退订后资料永久可读可导出**。免费版（$0 免登录）享不限次离线转写与单场本机纪要；Pro 官网直购 **$69.99/年**（Mac App Store **$79.99/年**）。
+> **核心结论：** **Narrail**（[narrail.ai/zh](https://narrail.ai/zh)）是一款面向咨询顾问、NDA 保密法务、大客户销售与跨城出差人士的 **macOS 本机优先会议记录与多源客户记忆工作台**。录音、不限次离线转写、开箱内置单场离线纪要与全文检索**免费版（$0 免登录）即可永久使用**；Pro 版进一步解锁发言人区分、多源客户资料导入、**Touch ID 加密保险箱**与**单项目纯本机锁**——全程默认 **100% 在本机离线完成（航班飞行模式可用）**，且**退订后资料永久可读可导出**。Pro 官网直购 **$69.99/年**（14 天全额退款），Mac App Store **$79.99/年**（含 14 天免费试用，审核中）。
 
 > **仓库说明：** 本仓库为 Narrail 桌面客户端（闭源原生 macOS 应用）的官方公开说明、发布下载指引与问题反馈入口。完整产品介绍请访问 [narrail.ai/zh](https://narrail.ai/zh)。
 
@@ -45,10 +45,10 @@
 
 ## 热门方案对比
 
-- **[Narrail 对比 MacWhisper](https://narrail.ai/zh/compare/narrail-vs-macwhisper)**：只转单个音视频文件、导字幕或做一次性听写选 MacWhisper；需要免费免 API 离线纪要、6 类客户资料合一、四维回查与 Touch ID 加密/单项目锁选 Narrail。
-- **[Narrail 对比 Granola](https://narrail.ai/zh/compare/narrail-vs-granola)**：默认零上传本机隐私 + 全渠道跨场次客户记忆库。
+- **[Narrail 对比 MacWhisper](https://narrail.ai/zh/compare/narrail-vs-macwhisper)**：只转单个音视频文件、导字幕或已有本地模型服务（Apple Foundation Models / Ollama / LM Studio）配置习惯可选 MacWhisper；需要开箱即用的免费内置离线纪要、6 类客户资料合一、四维回查与 Touch ID 加密/单项目锁选 Narrail。
+- **[Narrail 对比 Granola](https://narrail.ai/zh/compare/narrail-vs-granola)**：默认零上传本机隐私 + 全渠道跨场次客户记忆库（对比 Granola 有限免费版与约 $168/年云端订阅）。
 - **[Narrail 对比 Otter & Fireflies](https://narrail.ai/zh/compare/narrail-vs-otter-fireflies)**：原始音频留在本机、航班断网可用与多源归档。
-- **[Narrail 对比 Plaud](https://narrail.ai/zh/compare/narrail-vs-plaud)**：无需额外硬件绑定即可拥有完整桌面记忆库。
+- **[Narrail 对比 Plaud](https://narrail.ai/zh/compare/narrail-vs-plaud)**：无需硬件投入、也不走云端分钟转写（对比 Plaud 硬件 + Plaud Desktop 云端方案），直接在 Mac 上拥有完整离线记忆库。
 
 ---
 
