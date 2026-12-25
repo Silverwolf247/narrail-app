@@ -27,7 +27,7 @@
   <img alt="License" src="https://img.shields.io/badge/Distribution-Direct%20DMG%20%26%20Mac%20App%20Store-585862?style=flat-square" />
 </p>
 
-> **Quick Summary:** **Narrail** ([narrail.ai](https://narrail.ai)) is a local-first macOS meeting recorder and multi-source client memory workspace built for consultants, lawyers under NDA, enterprise sales leaders, and frequent travelers. Recording, unlimited offline transcription, built-in zero-config local summaries, and full-text search are **Free forever ($0, no account required)**, while Pro unlocks speaker separation, multi-source imports, **Touch ID Vault encryption**, and **Single-Project Local Lock**—all running **100% on-device in Airplane Mode**, with **zero post-cancel data lock-in**. Pro is **$69.99/yr Web Direct** (14-day full refund) or **$79.99/yr Mac App Store** (14-day free trial; listing in review).
+> **Quick Summary:** **Narrail** ([narrail.ai](https://narrail.ai)) is a local-first macOS meeting recorder, floating live-captions HUD, and multi-source client memory workspace built for consultants, lawyers under NDA, enterprise sales leaders, and frequent travelers. Recording, unlimited offline transcription, single-language live captions across 30+ call apps (including captions-only mode), built-in single-meeting local summaries with 17+ templates, and **5 free multi-source trial imports** (PDF, Word, PPT, Excel/CSV, email & chats) are **Free forever ($0, no account required)**. Pro unlocks **8-language real-time bilingual caption translation**, unlimited PDF/Office/email/7-platform chat imports with **23 smart templates**, up to 8-speaker separation, **Touch ID Vault encryption**, and **Single-Project Local Lock**—all running **100% on-device in Airplane Mode**, with **zero post-cancel data lock-in**. Pro is **$69.99/yr Web Direct** (14-day full refund) or **$79.99/yr Mac App Store** (14-day free trial; listing in review).
 
 <p align="center">
   <a href="https://narrail.ai">
@@ -43,20 +43,22 @@
 
 | Channel | Pricing | Link |
 |---|---|---|
-| **Direct Installer (.dmg)** | Free forever tier · Pro **$69.99/yr** or **$6.99/mo** (14-day full refund) | [Download Narrail v1.0.0 (.dmg)](https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.0.0.dmg) · [SHA-256](https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.0.0.dmg.sha256) |
+| **Direct Installer (.dmg)** | Free forever tier · Pro **$69.99/yr** or **$6.99/mo** (14-day full refund) | [Download Narrail v1.1.2 (.dmg)](https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.1.2.dmg) · [Download & Specs](https://narrail.ai/download) |
 | **Mac App Store** | Free forever tier · Pro **$79.99/yr** (14-day free trial) or **$7.99/mo** | In Review — see [narrail.ai](https://narrail.ai) |
 
-- **System requirements:** macOS 13.3+ (Apple Silicon recommended for fastest local transcription & summaries).
-- **No account required for Free tier:** Start recording, transcribing offline, and generating single-meeting local summaries immediately without signing in.
+- **System requirements:** Apple Silicon (M1–M6, arm64). Core offline recording, transcription, PDF/Office split workbench, and summaries run on **macOS 13.3+**; automatic call prompts require **macOS 14.2+**; on-device live bilingual translation requires **macOS 15.0+**.
+- **In-app auto-updates (Direct Edition):** Quietly checks for updates while idle with one-click upgrades that automatically defer restarts during active recordings, live captions, or note generation.
+- **No account required for Free tier:** Start recording, transcribing offline, viewing single-language live captions, and testing up to 5 PDF/Office/email/chat imports immediately without signing in.
 
 ---
 
 ## What Makes Narrail Different
 
-1. **100% Offline, End-to-End (Zero-Config Built-In Local Summaries)**
-   - Both in-person and online call capture, crash-resilient recording, unlimited offline transcription, and built-in single-meeting local summaries work completely offline on Free ($0)—with Pro adding offline speaker separation and cross-meeting recaps, even in Airplane Mode on long-haul flights.
-2. **6 Client Formats in One Local Timeline**
-   - Unify **meetings & calls**, **recorded demo videos** (with starred key frames linked to exact audio timestamps), **email threads**, **WhatsApp / Telegram / LINE / Zoom / LinkedIn / Discord exports**, **auto-split chat screenshots**, and **text-extracted whiteboard photos**.
+1. **Floating Live Captions HUD Across 30+ Call Apps + 100% Offline Flights**
+   - Quietly detects calls across Zoom, Teams, Google Meet, Webex, Slack, FaceTime, WhatsApp & browsers for **single-language live captions (Free)** — including **Captions-Only mode** (no audio saved), speaker-free voice separation, copy & star — and **8-language real-time bilingual translation (Pro)**.
+   - Unlimited offline transcription with word-level exact timing, crash-resilient recording, and built-in single-meeting local summaries with 17+ templates run completely offline on Free ($0), even in Airplane Mode on long-haul flights.
+2. **All-Format Unified Split Workbench & Client Timeline (First 5 Multi-Source Imports Free · Unlimited Pro)**
+   - Unify **meetings & calls**, **recorded demo videos** (with starred key frames linked to exact audio timestamps), **native PDF (with scanned OCR), Word (.docx/.rtf), PowerPoint (.pptx + speaker notes), Excel / CSV multi-sheet grids**, **email threads**, **7 chat platforms (WhatsApp, Telegram, LINE, Zoom, Google Chat, LinkedIn, Discord) with left/right dialogue bubbles & one-click sender switch**, **auto-split chat screenshots**, and **text-extracted whiteboard photos** — paired with **23 smart templates** and exact-location citations.
 3. **4-Dimensional Recall**
    - Retrieve any quote, commitment, or decision in seconds by **Person**, **Project**, **Actual Occurrence Date** (not just file import date), or **City**.
 4. **NDA & GDPR Privacy Architecture**
@@ -87,7 +89,8 @@ Looking for a **MacWhisper alternative**, **Granola alternative**, **Otter / Fir
 |---|---|---|---|---|---|
 | **Offline transcription in Airplane Mode** | Free, unlimited | On-device offline | Requires internet | Requires internet | Requires internet |
 | **Built-in offline AI summaries (zero config)** | Built-in on Free tier ($0) | External API or separate local provider (Apple Foundation Models / Ollama / LM Studio) | Cloud-generated | Cloud-generated | Cloud-generated |
-| **Multi-source client archive (meetings, email, WhatsApp/Telegram/LINE, video, whiteboard)** | 6 formats unified locally | Audio/video files only | Meetings only | Meetings only | Hardware audio + Plaud Desktop (cloud) |
+| **Live captions HUD across 30+ call apps** | Single-language Free · 8-lang bilingual Pro | No floating bilingual HUD | No | Cloud | No |
+| **Multi-source client archive (PDF/Office/Excel, email, 7 chat apps, video, whiteboard)** | First 5 free trial · Unlimited + 23 templates Pro | Audio/video files only | Meetings only | Meetings only | Hardware audio + Plaud Desktop (cloud) |
 | **4-axis recall (Person, Project, Date, City)** | Full cross-linked recall | Single-file list & folders | Folders & search | Keyword search | Basic tags |
 | **Video key-frame stars linked to spoken audio** | Built-in | Focused on subtitles | No | Cloud clips | No |
 | **Touch ID Vault + Single-Project Local Lock** | Built-in | No vault / project lock | No | No | No |

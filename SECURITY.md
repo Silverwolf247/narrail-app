@@ -10,10 +10,10 @@ Narrail is built on a **local-first** architecture for macOS:
 
 ## Verifying Official Direct Installers
 
-Official macOS direct installers are signed and notarized by Apple and published with matching SHA-256 checksums:
+Official macOS direct installers are signed and notarized by Apple and published at `downloads.narrail.ai`:
 
-- Installer: https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.0.0.dmg
-- Checksum: https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.0.0.dmg.sha256
+- Installer: https://downloads.narrail.ai/Narrail-Apple-Silicon-v1.1.2.dmg
+- Release & system requirements: https://narrail.ai/download
 
 ## Reporting a Vulnerability
 
